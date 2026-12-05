@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Jos | Jos Chamber of Commerce</title>
+    <meta name="description" content="Explore top attractions, business hubs, and local demographics in Jos, Plateau State with the Jos Chamber of Commerce.">
+    <meta name="author" content="Nanlung Micheal Longtau">
+
+    
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+
+    
+    <meta property="og:title" content="Discover Jos | Jos Chamber of Commerce">
+    <meta property="og:description" content="Explore top attractions, business hubs, and local demographics in Jos, Plateau State with the Jos Chamber of Commerce.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://niajaboy.github.io/wdd231/chamber/discover.html">
+    <meta property="og:image" content="https://niajaboy.github.io/wdd231/chamber/images/logo.svg">
+
+    
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+   
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/medium.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    
+    <script type="module" src="scripts/discover.js"></script>
+</head>
+<body>
+    <header>
+        <div class="logo-box">
+            <img src="images/logo.svg" alt="Jos Chamber of Commerce Logo" width="80" height="80">
+            <p class="site-title">Jos Chamber of Commerce</p>
+        </div>
+
+        <button type="button" id="menu" aria-label="Toggle navigation menu"></button>
+
+        <nav>
+            <ul class="navigation">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="directory.html">Directory</a></li>
+                <li><a href="discover.html" class="active">Discover</a></li>
+                <li><a href="join.html">Join</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Discover Jos, Plateau State</h1>
+
+        <!-- Visitor Welcome Banner (populated with localStorage) -->
+        <section class="visit-banner" aria-label="Visitor message">
+            <p id="visit-message"></p>
+            <button type="button" id="close-banner" aria-label="Close welcome message">&times;</button>
+        </section>
+
+        <!-- Area Demographics & Overview -->
+        <section class="demographics-box">
+            <h2>Why Businesses Choose Jos</h2>
+            <p>
+                Known as the "Home of Peace and Tourism," Jos sits at an elevation of over 1,200 meters, giving it a mild climate year-round. With a growing metro population of over 900,000, strong agricultural output, mining heritage, and an expanding tech and hospitality sector, Jos offers reliable talent and steady market demand.
+            </p>
+        </section>
+
+        <!-- 8 Places of Interest Grid -->
+        <section id="discover-grid" class="discover-grid" aria-label="Places of interest in Jos">
+            <!-- Cards generated dynamically from places.mjs -->
+        </section>
+    </main>
+
+    <footer>
+        <div>
+            <p><strong>Jos Chamber of Commerce</strong></p>
+            <address>
+                14 Yakubu Gowon Way, Jos, Plateau State<br>
+                <a href="mailto:info@joschamber.org">info@joschamber.org</a> | +234 800 555 0199
+            </address>
+        </div>
+        <div>
+            <p>WDD 231 Class Project | Nanlung Micheal Longtau</p>
+            <p>&copy; <span id="current-year"></span> Jos Chamber of Commerce</p>
+            <p id="last-modified"></p>
+        </div>
+    </footer>
+</body>
+</html>

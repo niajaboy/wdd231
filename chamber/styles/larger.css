@@ -1,7 +1,8 @@
-/* Apply to screens 768px and wider */
+
+
 @media screen and (min-width: 768px) {
 
-    /* Header & Navigation */
+    
     header {
         display: flex;
         align-items: center;
@@ -41,14 +42,15 @@
         border-radius: 4px;
     }
 
-    /* Grid View - Multi-column */
+    
     #members-container.grid-view {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
         gap: 1.5rem;
     }
 
-    /* List View - Single-Row Layout */
+    
+    
     .list-view .member-card {
         display: grid;
         grid-template-columns: 1.5fr 2fr 1.2fr 1.5fr;
@@ -65,7 +67,7 @@
         margin: 0;
     }
 
-    /* Footer */
+    
     footer {
         display: flex;
         justify-content: space-around;
@@ -73,7 +75,7 @@
         text-align: left;
     }
 
-    /* Home Page Desktop Layout */
+    
     .hero-overlay {
         padding: 1.5rem;
     }
@@ -100,7 +102,8 @@
         gap: 1.5rem;
     }
 
-    /* Join Page Desktop Layout: Form on left, 4 cards on right */
+    
+
     .join-layout {
         display: grid;
         grid-template-columns: 2fr 1fr;
@@ -110,5 +113,21 @@
 
     .membership-cards h2 {
         text-align: left;
+    }
+    .discover-grid {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-areas:
+            "card1 card2 card3"
+            "card4 card5 card6"
+            "card7 card8 .";
+    }
+
+    .discover-card img {
+        transition: transform 0.3s ease, filter 0.3s ease;
+    }
+
+    .discover-card img:hover {
+        transform: scale(1.05);
+        filter: brightness(1.08);
     }
 }
