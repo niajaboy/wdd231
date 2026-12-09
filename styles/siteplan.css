@@ -1,5 +1,5 @@
 
-/* General styling */
+
 
 * {
     box-sizing: border-box;
@@ -14,7 +14,7 @@ body {
     line-height: 1.6;
 }
 
-/* Header */
+
 
 header {
     background-color: #123047;
@@ -32,7 +32,7 @@ header p {
     margin-top: 0;
 }
 
-/* Main content */
+
 
 main {
     max-width: 900px;
@@ -61,8 +61,6 @@ h3 {
 p, li {
     font-size: 16px;
 }
-
-/* Color scheme */
 
 .color-list {
     display: grid;
@@ -100,7 +98,7 @@ p, li {
     border: 1px solid #cccccc;
 }
 
-/* Typography examples */
+
 
 .montserrat-example {
     font-family: "Montserrat", sans-serif;
@@ -112,7 +110,7 @@ p, li {
     color: #123047;
 }
 
-/* Wireframe images */
+
 
 .wireframe-image {
     display: block;
@@ -125,7 +123,6 @@ p, li {
 }
 
 
-/* Footer */
 
 footer {
     background-color: #123047;

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Nanlung Micheal Longtau">
+  <meta name="description" content="Browse BrightGrid Solar panels, inverters, batteries, solar kits and accessories for homes and businesses.">
+  <meta property="og:title" content="Solar Products | BrightGrid Solar">
+  <meta property="og:description" content="Compare solar panels, inverters, batteries and accessories from BrightGrid Solar.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/solar-home.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Solar Products | BrightGrid Solar</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script type="module" src="scripts/products.mjs"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="images/logo.svg" alt="BrightGrid Solar symbol" width="48" height="48"><span>BrightGrid <strong>Solar</strong></span></a>
+    <button id="nav-button" class="hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav"></button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a class="active" aria-current="page" href="products.html">Products</a><a href="services.html">Services & Contact</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="page-hero">
+      <p class="eyebrow">OUR PRODUCT RANGE</p><h1>Find the right pieces<br><span>for your solar system.</span></h1>
+      <p>Browse our sample product catalogue. Product prices are illustrative estimates and should be confirmed with BrightGrid before purchase.</p>
+    </section>
+    <section class="catalog-section" id="product-list">
+      <div class="catalog-top">
+        <div><p class="eyebrow">15 SOLAR SOLUTIONS</p><h2>Explore the catalogue</h2><p id="product-count" class="muted">Loading products…</p></div>
+        <div class="catalog-controls">
+          <label for="product-search">Search products</label><input id="product-search" type="search" placeholder="Try battery or inverter">
+          <label for="category-filter">Filter by category</label>
+          <select id="category-filter"><option value="All">All categories</option><option>Solar Panels</option><option>Inverters</option><option>Batteries</option><option>Accessories</option><option>Solar Kits</option></select>
+        </div>
+      </div>
+      <div id="product-grid" class="product-grid" aria-live="polite"><p>Loading the product catalogue…</p></div>
+      <p id="catalog-message" class="catalog-message" role="status"></p>
+    </section>
+    <section class="cta-band compact-band"><div><p class="eyebrow">NEED HELP CHOOSING?</p><h2>Not sure what your system needs?</h2><p>Tell us about your appliances and backup requirements.</p></div><a class="button button-yellow" href="services.html#contact">Ask for guidance →</a></section>
+  </main>
+  <dialog id="product-dialog" class="product-dialog" aria-labelledby="dialog-title">
+    <button id="dialog-close" class="dialog-close" aria-label="Close product details">×</button>
+    <p class="eyebrow">PRODUCT DETAILS</p><h2 id="dialog-title">Product name</h2><div id="dialog-content"></div>
+    <button id="save-product" class="button button-dark" type="button">☆ Save to favourites</button>
+  </dialog>
+  <footer class="site-footer">
+    <div class="footer-main"><div class="footer-brand"><a class="brand brand-light" href="index.html"><img src="images/logo.svg" alt="" width="42" height="42"><span>BrightGrid <strong>Solar</strong></span></a><p>Helping homes and businesses explore cleaner, more dependable energy.</p></div><div><h2>Explore</h2><a href="index.html">Home</a><a href="services.html">Services</a><a href="services.html#contact">Contact</a></div><div><h2>Contact</h2><p>Nigeria</p><a href="services.html#contact">Make an enquiry →</a></div></div>
+    <div class="footer-bottom"><span>© <span id="year">2026</span> BrightGrid Solar</span><a href="attributions.html">Attributions</a><span>Created by Nanlung Micheal Longtau</span></div>
+  </footer>
+</body>
+</html>
