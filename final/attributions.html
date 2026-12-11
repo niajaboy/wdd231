@@ -1,23 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="author" content="Nanlung Micheal Longtau">
   <meta name="description" content="Sources and attributions for the BrightGrid Solar website.">
+  <meta property="og:title" content="Attributions | BrightGrid Solar">
+  <meta property="og:description" content="Image, content and typography credits for the BrightGrid Solar website.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://niajaboy.github.io/wdd231/final/attributions.html">
+  <meta property="og:image" content="https://niajaboy.github.io/wdd231/final/images/solar-home.webp">
   <title>Attributions | BrightGrid Solar</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/normalize.css">
   <link rel="stylesheet" href="styles/styles.css">
+  <script type="module" src="scripts/main.mjs"></script>
 </head>
-
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <a class="brand" href="index.html">
-      <img src="images/logo.svg" alt="BrightGrid Solar symbol" width="48" height="48">
+      <img src="images/logo.svg" alt="" width="48" height="48">
       <span>BrightGrid <strong>Solar</strong></span>
     </a>
-    <nav class="primary-nav action-nav" aria-label="Main navigation">
+    <button id="nav-button" class="hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav"></button>
+    <nav id="primary-nav" class="primary-nav action-nav" aria-label="Main navigation">
       <a href="index.html">Home</a>
       <a href="products.html">Products</a>
       <a href="services.html">Services &amp; Contact</a>
@@ -59,13 +69,11 @@
 
   <footer class="site-footer">
     <div class="footer-bottom">
-  <span>© <span id="year">2026</span> BrightGrid Solar</span>
-  <a href="attributions.html">Attributions</a>
-  <a href="https://www.loom.com/share/973de549b6bc4146bdac1d16b1bd43a7" target="_blank" rel="noopener">Video</a>
-  <span>Created by Nanlung Micheal Longtau</span>
-</div>
-
+      <span>© <span id="year">2026</span> BrightGrid Solar</span>
+      <a href="attributions.html">Attributions</a>
+      <a href="https://www.loom.com/share/973de549b6bc4146bdac1d16b1bd43a7" target="_blank" rel="noopener">Video</a>
+      <span>Created by Nanlung Micheal Longtau</span>
+    </div>
   </footer>
 </body>
-
 </html>
